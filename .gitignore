@@ -1,0 +1,7 @@
+*_history
+*_recovery
+*win64
+*.res
+*.dproj.local
+*ProjectCadastroDelphi.identcache
+
